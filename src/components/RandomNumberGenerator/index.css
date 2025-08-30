@@ -1,0 +1,43 @@
+.total-background {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/random-no-generator-bg.png');
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  text-align: center;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  background-color: white;
+  height: 300px;
+  width: 300px;
+  border-style: solid;
+  border-radius: 20px;
+  border-color: white;
+  box-shadow: 50ch;
+}
+.heading {
+  color: #0b69ff;
+  font-weight: bold;
+  font-family: 'Roboto';
+  font-size: 30px;
+}
+.paragraph {
+  color: #333333;
+  font-family: 'Roboto';
+}
+.button {
+  background-color: #0b69ff;
+  color: white;
+  border-style: none;
+  border-radius: 5px;
+  font-family: 'Roboto';
+  height: 28px;
+  width: 70px;
+}
+.paragraph-2 {
+  color: #0b69ff;
+  font-size: 40px;
+  font-weight: bold;
+}
